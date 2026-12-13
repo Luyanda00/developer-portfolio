@@ -1,7 +1,7 @@
 [
   {
     "slug": "tcp-protectors",
-    "title": "TCP Protectors",
+    "title": "Panic Button",
     "summary": "A panic alert and response platform for households and security teams.",
     "category": "Emergency response",
     "headline": "One incident, two views.",
@@ -21,14 +21,14 @@
       {
         "id": "c76392cd-4070-51a4-ab0d-faed7f21917d",
         "title": "Control-room incident queue",
-        "alt": "TCP Protectors control-room workspace showing demo incident DEMO-001 marked test and acknowledged.",
+        "alt": "Panic Button's control-room workspace showing demo incident DEMO-001 marked test and acknowledged.",
         "caption": "The operator can see the incident reference and acknowledgement status in the live queue.",
         "file": "c76392cd-4070-51a4-ab0d-faed7f21917d.png"
       },
       {
         "id": "6de49249-3c40-5424-a2bb-9183bd0353a0",
         "title": "Household panic screen",
-        "alt": "Mobile TCP Protectors household page showing an acknowledged test incident and the red hold-for-panic button.",
+        "alt": "Mobile Panic Button household page showing an acknowledged test incident and the red hold-for-panic button.",
         "caption": "The household sees the matching test incident above the hold-to-trigger action.",
         "file": "6de49249-3c40-5424-a2bb-9183bd0353a0.png"
       }

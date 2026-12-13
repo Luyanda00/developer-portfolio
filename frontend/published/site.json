@@ -8,15 +8,24 @@
     "portraitAlt": "Luyanda Nkosi in a yellow cap and navy T-shirt"
   },
   "about": {
-    "bio": "I’m a web and mobile software engineer based in Gauteng, South Africa. I build responsive websites and apps, with hands-on experience in PHP, MySQL and JavaScript.\n\nMy recent work has taken me from emergency response to student housing operations. I enjoy working through the details that make an app useful in practice, from what an operator sees during an incident to how staff know which beds they can offer.",
+    "bio": "I’m a software developer based in Gauteng, South Africa, with a National Diploma in Information Technology. I build full-stack web applications, from responsive interfaces and REST APIs to the databases that support them. I work with React, TypeScript, JavaScript, PHP, Python and SQL, and I’m comfortable taking a feature from design through implementation and testing.\n\nI’m particularly interested in building software that makes day-to-day work easier. I enjoy turning business rules into clear workflows, thinking through what happens when something goes wrong, and making sure the people using the system know what to do next.",
     "skills": [
       "HTML & CSS",
       "JavaScript",
+      "Tailwind CSSReact",
+      "TypeScript",
+      "JavaScript",
+      "HTML & CSS",
       "Tailwind CSS",
       "PHP",
+      "Python",
+      "SQL",
+      "FastAPI",
+      "Express",
+      "PostgreSQL",
       "MySQL",
-      "Android",
-      "Apache Cordova"
+      "Docker",
+      "Git & GitHub"
     ],
     "portrait": null,
     "portraitAlt": "Luyanda Nkosi in a suit sitting on a bench"
@@ -24,14 +33,17 @@
   "qualifications": {
     "entries": [
       {
-        "label": "Graduate",
-        "title": "National Diploma in IT",
-        "institution": "Vaal University of Technology",
-        "description": "Majored in Software Development and Web Development.",
+        "link": "",
         "tags": [
+          "PHP",
+          "SQL",
+          "HTML",
+          "CSS",
           "Java",
           "Python"
         ],
+        "label": "Graduate",
+        "title": "National Diploma in IT",
         "modules": [
           "Project Management",
           "Business Analysis",
@@ -39,7 +51,8 @@
           "Software Development",
           "Web Development"
         ],
-        "link": ""
+        "description": "Majored in Software Development and Web Development.",
+        "institution": "Vaal University of Technology"
       }
     ]
   },
