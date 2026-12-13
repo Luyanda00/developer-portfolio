@@ -1,0 +1,12 @@
+[
+  {
+    "slug": "tcp-protectors",
+    "title": "TCP Protectors",
+    "summary": "A panic alert and response platform for households and security teams."
+  },
+  {
+    "slug": "residence-management",
+    "title": "Residence Management",
+    "summary": "A React and TypeScript residence portal for bed allocations, resident stay details, campus directions and support requests."
+  }
+]

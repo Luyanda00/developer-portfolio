@@ -1,0 +1,52 @@
+{
+  "home": {
+    "availability": "Seeking software\nengineering roles",
+    "role": "Full-stack software engineer",
+    "specialty": "Web & mobile",
+    "footerRole": "Full-stack web & mobile engineer",
+    "portrait": null,
+    "portraitAlt": "Luyanda Nkosi in a yellow cap and navy T-shirt"
+  },
+  "about": {
+    "bio": "I’m a web and mobile software engineer based in Gauteng, South Africa. I build responsive websites and apps, with hands-on experience in PHP, MySQL and JavaScript.\n\nMy recent work has taken me from emergency response to student housing operations. I enjoy working through the details that make an app useful in practice, from what an operator sees during an incident to how staff know which beds they can offer.",
+    "skills": ["HTML & CSS", "JavaScript", "Tailwind CSS", "PHP", "MySQL", "Android", "Apache Cordova"],
+    "portrait": null,
+    "portraitAlt": "Luyanda Nkosi in a suit sitting on a bench"
+  },
+  "qualifications": {
+    "entries": [{
+      "label": "Graduate",
+      "title": "National Diploma in IT",
+      "institution": "Vaal University of Technology",
+      "description": "Majored in Software Development and Web Development.",
+      "tags": ["Java", "Python"],
+      "modules": ["Project Management", "Business Analysis", "System Software", "Software Development", "Web Development"],
+      "link": ""
+    }]
+  },
+  "achievements": {
+    "entries": [{
+      "label": "2nd place · AI category",
+      "title": "Ekurhuleni Hackathon",
+      "description": "Built an AI-powered solution with a team, using Angular, Ionic, Python, Firebase, Amazon Cloud and Figma.",
+      "tags": ["Angular", "Ionic", "Python", "Firebase", "Amazon Cloud", "Figma"],
+      "link": ""
+    }, {
+      "label": "Full-stack development",
+      "title": "FNB App Academy Graduate",
+      "description": "Completed the nine-week programme, earned 32 credits and received a full-stack developer certificate.",
+      "tags": [],
+      "link": ""
+    }]
+  },
+  "contact": {
+    "intro": "I’m looking for software engineer opportunities where I can contribute to web or mobile products and grow alongside a team. If you have a role in mind, I’d like to hear from you.",
+    "email": "luyandankosi309@gmail.com",
+    "phone": "060 364 1221",
+    "dial": "+27603641221",
+    "github": "https://github.com/Luyanda00",
+    "linkedin": "https://www.linkedin.com/in/luyanda-nkosi-professional-profile/",
+    "portrait": null,
+    "portraitAlt": "Luyanda Nkosi adjusting his tie outdoors"
+  }
+}

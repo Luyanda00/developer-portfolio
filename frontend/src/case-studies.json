@@ -1,0 +1,78 @@
+[
+  {
+    "slug": "tcp-protectors",
+    "category": "Emergency response",
+    "headline": "One incident, two views.",
+    "problem": "When someone requests emergency assistance, the household needs a clear indication that the control room has received it. Operators need to see which incidents are new, who acknowledged them, and whether a response unit has been assigned.",
+    "implementation": "I built a hold-to-trigger panic action for the household view and an incident queue for the control room. Both views use the same public incident reference. The backend records status changes with the actor and timestamp, so operators can trace the handover from acknowledgement to dispatch.",
+    "decision": "I used an idempotency key for the panic request and database transactions for acknowledgement and dispatch. Repeated requests with the same key can return the existing incident, and row locks let the server check the current state before changing it. This keeps retries and concurrent operator actions from being treated as fresh events. It also makes handling transaction failures and slow connections part of the workflow design.",
+    "verification": "In an isolated local demo, I signed in as a household member and a control-room operator. Both screens showed the same seeded test incident, DEMO-001, as acknowledged. I reviewed the server-side status and dispatch checks in the source. The captures verify the two views for a test incident. Live notification delivery, map tracking, and real dispatch were outside this demo check.",
+    "stack": [
+      "PHP",
+      "MySQL",
+      "JavaScript",
+      "PWA",
+      "Android"
+    ],
+    "images": [
+      {
+        "key": "tcp-control",
+        "title": "Control-room incident queue",
+        "alt": "TCP Protectors control-room workspace showing demo incident DEMO-001 marked test and acknowledged.",
+        "caption": "The operator can see the incident reference and acknowledgement status in the live queue."
+      },
+      {
+        "key": "tcp-mobile",
+        "title": "Household panic screen",
+        "alt": "Mobile TCP Protectors household page showing an acknowledged test incident and the red hold-for-panic button.",
+        "caption": "The household sees the matching test incident above the hold-to-trigger action."
+      }
+    ]
+  },
+  {
+    "slug": "residence-management",
+    "category": "Student housing operations",
+    "headline": "From a bed allocation to the resident’s My Stay.",
+    "problem": "Residence staff need to tell which beds are available for a given date range, including temporary holds and maintenance blocks. Residents need one place to see their assignment, find the building and follow up on documents and support requests.",
+    "implementation": "I rebuilt the core residence workflows in React and TypeScript, backed by an Express API and PostgreSQL. In Rooms & Beds, managers can filter inventory, allocate a bed, place a hold or block a bed for maintenance. Residents see their own assignment in My Stay and can open the building on the interactive campus map. The portal also supports private document uploads and reviews, inbox notifications, and maintenance cases that residents can track and confirm as resolved.",
+    "decision": "The allocation API models bookings and holds against individual beds and date ranges. It locks the relevant bed and resident records in a transaction before checking for overlaps and returns a conflict if either already has a blocking commitment. Document and case downloads check the signed-in user’s access on each request. The Step 7 project includes a Docker Compose environment with PostgreSQL and Mailpit, plus Vitest, Playwright and GitHub Actions checks.",
+    "verification": "In the seeded Step 7 demo, I assigned Acacia House, Room 101, Bed 2 as a manager and verified the same assignment as the resident in My Stay. I opened the corresponding campus-map pin, switched residences and used the browser’s Back button to restore the first selection. I also submitted a maintenance issue and verified its Reported status. The React build and six Vitest unit tests passed.",
+    "stack": [
+      "React",
+      "TypeScript",
+      "Express",
+      "PostgreSQL",
+      "Docker Compose",
+      "Leaflet",
+      "Vitest",
+      "Playwright",
+      "GitHub Actions"
+    ],
+    "images": [
+      {
+        "key": "residence-react-rooms",
+        "title": "Rooms & Beds",
+        "alt": "React manager workspace showing the Rooms and Beds inventory in Acacia House.",
+        "caption": "Managers filter the inventory by date and residence, then manage allocations, holds and maintenance blocks."
+      },
+      {
+        "key": "residence-react-stay",
+        "title": "My Stay",
+        "alt": "React resident portal showing the Acacia House Room 101 Bed 2 assignment and a View on map link.",
+        "caption": "The resident sees the same assignment and can open the building’s directions from My Stay."
+      },
+      {
+        "key": "residence-react-map",
+        "title": "Residence map",
+        "alt": "Interactive demo campus map with Acacia House selected and directions displayed alongside it.",
+        "caption": "The map links each fictional residence pin to directions from the main gate."
+      },
+      {
+        "key": "residence-react-request",
+        "title": "Maintenance request",
+        "alt": "Resident’s private maintenance case for the garden entrance light, showing Reported status.",
+        "caption": "Residents can open a reported issue and follow its status and conversation from the portal."
+      }
+    ]
+  }
+]
