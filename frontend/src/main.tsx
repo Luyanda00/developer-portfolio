@@ -141,7 +141,7 @@ function Home() {
       <section className="hero">
         <div className="wrap hero-inner">
           <h1 className="hero-title">
-            <span className="hero-script">ENGINEER</span>
+            <span className="hero-script">DEVELOPER</span>
             <span className="hero-word">PORTFOLIO</span>
           </h1>
           <img className="hero-portrait" src={portraitUrl(home.portrait, heroPortrait)} alt={home.portraitAlt} fetchPriority="high" />

@@ -1,18 +1,19 @@
 {
   "home": {
-    "availability": "Seeking software\nengineering roles",
-    "role": "Full-stack software engineer",
-    "specialty": "Web & mobile",
-    "footerRole": "Full-stack web & mobile engineer",
+    "role": "Full-Stack Developer",
     "portrait": null,
-    "portraitAlt": "Luyanda Nkosi in a yellow cap and navy T-shirt"
+    "specialty": "Web & Mobile",
+    "footerRole": "Full-Stack Software Developer",
+    "portraitAlt": "Luyanda Nkosi in a yellow cap and navy T-shirt",
+    "availability": "Open to junior \ndeveloper roles"
   },
   "about": {
     "bio": "I’m a software developer based in Gauteng, South Africa, with a National Diploma in Information Technology. I build full-stack web applications, from responsive interfaces and REST APIs to the databases that support them. I work with React, TypeScript, JavaScript, PHP, Python and SQL, and I’m comfortable taking a feature from design through implementation and testing.\n\nI’m particularly interested in building software that makes day-to-day work easier. I enjoy turning business rules into clear workflows, thinking through what happens when something goes wrong, and making sure the people using the system know what to do next.",
     "skills": [
       "HTML & CSS",
       "JavaScript",
-      "Tailwind CSSReact",
+      "Tailwind CSS",
+      "React",
       "TypeScript",
       "JavaScript",
       "HTML & CSS",
